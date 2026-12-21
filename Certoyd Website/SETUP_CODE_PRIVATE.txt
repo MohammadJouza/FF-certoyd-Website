@@ -1,5 +1,0 @@
-PRIVATE ONE-TIME SETUP CODE — DO NOT UPLOAD THIS FILE TO public_html
-
-C7hiDBD1vnvN534XqIjmbTkCkqMJmifLsbjUWgRq4gQ
-
-Enter this code at /admin/ only on your actual HTTPS website, then choose your own username and password. The code is invalidated on successful setup.
